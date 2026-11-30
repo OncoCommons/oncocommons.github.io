@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+._*
+
+# JetBrains IDEs (IntelliJ, PyCharm, ...)
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Jekyll build output and caches (only created if you build locally)
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Ruby / Bundler (only if you build locally)
+.bundle/
+vendor/
