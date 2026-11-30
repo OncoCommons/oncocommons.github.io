@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OncoCommons</title>
 <meta name="description" content="OncoCommons: harmonised clinical cancer genomics data, for research and care.">
+<link rel="icon" type="image/svg+xml" href="assets/logo/oncocommons-mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
@@ -50,7 +51,9 @@
     border-bottom: 1px solid var(--rule);
   }
   .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 60px; }
-  .brand { font-family: var(--sans); font-weight: 600; font-size: 19px; color: var(--blue); text-decoration: none; letter-spacing: -0.01em; }
+  .brand { display: inline-flex; align-items: center; gap: 9px; font-family: var(--sans); font-weight: 400; font-size: 19px; color: var(--blue); text-decoration: none; letter-spacing: -0.01em; }
+  .brand svg { width: 30px; height: 30px; flex: none; }
+  .brand b { font-weight: 600; color: var(--navy); }
   nav ul { display: flex; gap: 22px; list-style: none; margin: 0; padding: 0; font-size: 15px; }
   nav a { color: var(--navy); text-decoration: none; }
   nav a:hover { color: var(--blue); }
@@ -209,7 +212,7 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top">OncoCommons</a>
+    <a class="brand" href="#top" aria-label="OncoCommons home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 0 100 100" aria-hidden="true" focusable="false"><g fill="none" stroke="#1E4FC2" stroke-width="10" stroke-linecap="round"><path d="M74.04 25.96 A34 34 0 0 0 48.22 16.05"/><path d="M33.52 20.26 A34 34 0 0 0 16.87 42.35"/><path d="M16.87 57.65 A34 34 0 0 0 33.52 79.74"/><path d="M48.22 83.95 A34 34 0 0 0 74.04 74.04"/></g><circle cx="50" cy="50" r="11" fill="#E2483B"/></svg><span><b>Onco</b>Commons</span></a>
     <nav aria-label="Sections">
       <ul>
         <li><a href="#introduction">Introduction</a></li>
